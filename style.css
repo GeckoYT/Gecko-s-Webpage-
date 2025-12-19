@@ -1,0 +1,149 @@
+
+* {
+    font-size: 16px;
+    font-weight: bold;
+    font-family: 'montserrat';
+    color: black;
+    background: white;
+    text-decoration: none;
+}
+
+
+
+/* Short Nav Bar */
+
+.nav-bar {
+    background: var(--background-color);
+    padding: 10px 0;
+}
+
+.nav-bar ul { 
+    list-style: none;
+    padding: 0; 
+    margin: 0; 
+}
+
+.nav-bar ul li a {
+    float: left;
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between;
+    padding: 7px;
+    border-style:none;
+}
+
+
+
+/* Main Title */
+.main-title {
+    font-size: 32px;
+    font-weight: 600px;
+    font-weight: bold;
+    font-family: 'montserrat';
+}
+
+.pfp-container {
+  display: flex;
+  align-items: center;
+}
+
+.pfp {
+  width: 75px;
+  height: 75.5px;
+  border-radius: 50%; /* Makes the image circular */
+  margin-left: 15px;
+  margin-bottom: 10px;
+}
+
+.pfp:hover {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%; /* Makes the image circular */
+  margin-left: 15px;
+  margin-bottom: 10px;
+}
+
+/* Fact Title */
+
+.facts {
+    padding: 20px;
+    margin: 20px;
+    border-radius: 8px;
+    border-style: solid;
+    border-color: white;
+}
+
+.facts .fact-title {
+    font-size: 20px;
+    font-weight: bold;
+    font-family: 'montserrat';
+    padding: 2px;
+}
+
+/* Facts section */
+
+.facts .facts-container {
+    display: flex;
+    align-content: space-around;
+    justify-content: space-around;
+    gap: 10px;
+    background-color: var(--secondary-color);
+    padding: 10px;
+    margin: 10px;
+}
+
+/* Facts 1 section */
+
+.facts .container {
+    display: flex;
+    align-content: space-around;
+    justify-content: space-around;
+    gap: 10px;
+    background-color: var(--secondary-color);
+    padding: 10px;
+    margin: 10px;
+}
+
+.detailed {
+    background-color: #007FFF;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}   
+
+.quote .quote-text{
+    padding: 20px;
+    background-color: #007FFF;
+    color:white;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    margin-right: 750px;
+
+}
+
+/* Quotes styles */
+
+
+
+/* Scrollbar Styles */
+
+
+
+
+
+
+/* Main color Scheme */
+:root {
+    --primary-color:  #000000;
+    --secondary-color: #FFFFFF;
+    --tertiary-color: #CCCCCC;
+    --quaternary-color: #EEEEEE;
+    --background-color: #F5F5F5;
+    --text-color: #333333;
+}
+
+/* Other colors */
+
